@@ -1,0 +1,11 @@
+@TaskManagement_HostAddress = http://localhost:5045
+
+GET {{TaskManagement_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{TaskManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
