@@ -8,6 +8,7 @@ namespace TaskManagement.Dtos.Tasks
         public DateTime FromDate { get; set; }
         public DateTime ToDate { get; set; }
         public long StatusId { get; set; }
+        public string StatusName { get; set; } = string.Empty;
         public long UserId { get; set; }
     }
 }
